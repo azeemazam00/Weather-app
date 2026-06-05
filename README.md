@@ -25,15 +25,17 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
+## Project overview
 
-When you're ready, run:
+This project is built with Expo Router and demonstrates the key React Native topics in your syllabus:
 
-```bash
-npm run reset-project
-```
+- React Native core components: `View`, `Text`, `Image`, `TextInput`, `TouchableOpacity`, `ScrollView`, `FlatList`
+- Styling and responsive layout with React Native StyleSheet and Flexbox
+- Expo Router navigation with stack and tab navigation
+- API fetching with `axios`, loading states, and error handling
+- User input handling and navigation between screens
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+See `SYLLABUS.md` for a full syllabus mapping of topics to project files.
 
 ## Learn more
 
